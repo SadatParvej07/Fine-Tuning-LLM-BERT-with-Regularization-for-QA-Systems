@@ -1,0 +1,6 @@
+Training Results: {'train_runtime': 1038.763, 'train_samples_per_second': 15.403, 'train_steps_per_second': 0.963, 'total_flos': 3135561080832000.0, 'train_loss': 0.8269641904830932, 'epoch': 0.182648401826484}
+ 
+
+Evaluation Results: {'eval_loss': 0.5063984394073486, 'eval_exact_match': 87.04824976348155, 'eval_squad_f1': 87.04824976348155, 'eval_start_accuracy': 0.8704824976348156, 'eval_end_accuracy': 0.8992431409649952, 'eval_runtime': 64.8705, 'eval_samples_per_second': 162.94, 'eval_steps_per_second': 20.379, 'epoch': 0.182648401826484}
+
+Training Report: {'train_loss': 0.8269641904830932, 'train_runtime': 1038.763, 'train_samples_per_second': 15.403, 'train_steps_per_second': 0.963, 'epoch': 0.182648401826484}
